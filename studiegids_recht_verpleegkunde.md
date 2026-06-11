@@ -77,15 +77,15 @@ Gebruik beelden in dit hoofdstuk als geheugenankers: koppel elk schema of elke i
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 2: Hoofdstuk 1 Het begrip recht
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 1 het begrip recht. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 2: Het begrip recht
+In dit hoofdstuk bouw je stap voor stap inzicht op in het begrip recht. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op belangen, staat, sociale, politieke, filosofische. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: Recht moet de samenleving ordenen en in stand houden -> Het recht vereist gezag.
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 1 het begrip recht in eigen woorden uitleggen.
+- Je kan de kern van het begrip recht in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -113,15 +113,15 @@ Gebruik beelden in dit hoofdstuk als geheugenankers: koppel elk schema of elke i
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 3: Hoofdstuk 2 Bronnen van het recht
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 2 bronnen van het recht. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 3: Bronnen van het recht
+In dit hoofdstuk bouw je stap voor stap inzicht op in bronnen van het recht. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op macht, besluit, korte, structuur-, overgangsslide. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: Bronnen van het recht -> De wetgeving -> Internationaal en Europees niveau -> Nationaal niveau -> Thema 18.
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 2 bronnen van het recht in eigen woorden uitleggen.
+- Je kan de kern van bronnen van het recht in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -168,15 +168,15 @@ Gebruik beelden in dit hoofdstuk als geheugenankers: koppel elk schema of elke i
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 4: Hoofdstuk 3 Indeling van het recht
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 3 indeling van het recht. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 4: Indeling van het recht
+In dit hoofdstuk bouw je stap voor stap inzicht op in indeling van het recht. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op recht, privaatrecht, internationaal, publiek, gw-recht. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: Nationaal recht -> Nationaal recht -> Grensoverschrijdend recht.
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 3 indeling van het recht in eigen woorden uitleggen.
+- Je kan de kern van indeling van het recht in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -207,15 +207,15 @@ Dit hoofdstuk is vooral tekstueel: maak zelf een eenvoudig schema van begrippen,
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 5: Hoofdstuk 4 Kenmerken van onze staat
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 4 kenmerken van onze staat. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 5: Kenmerken van onze staat
+In dit hoofdstuk bouw je stap voor stap inzicht op in kenmerken van onze staat. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op korte, structuur-, overgangsslide, beperkt, tekstmateriaal. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: Kenmerken Belgische staat -> Wetgevende overheden -> Bestuurlijke overheden -> Wie is bevoegd binnen de gezondheidssector? -> Wie zijn dit? -> Federaal niveau Minister Frank Vandenbroucke FOD Sociale zekerheid.
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 4 kenmerken van onze staat in eigen woorden uitleggen.
+- Je kan de kern van kenmerken van onze staat in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -273,15 +273,15 @@ Gebruik beelden in dit hoofdstuk als geheugenankers: koppel elk schema of elke i
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 6: Hoofdstuk 1 Begrippen
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 1 begrippen. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 6: Begrippen
+In dit hoofdstuk bouw je stap voor stap inzicht op in begrippen. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op persoon, rechtsbekwaamheid, rechten, handelingsbekwaamheid, natuurlijke. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: De natuurlijke persoon of fysieke persoon (bv..
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 1 begrippen in eigen woorden uitleggen.
+- Je kan de kern van begrippen in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -302,15 +302,15 @@ Dit hoofdstuk is vooral tekstueel: maak zelf een eenvoudig schema van begrippen,
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 7: Hoofdstuk 2 Begin van de natuurlijke persoon
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 2 begin van de natuurlijke persoon. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 7: Begin van de natuurlijke persoon
+In dit hoofdstuk bouw je stap voor stap inzicht op in begin van de natuurlijke persoon. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op kind, ouders, casus, moeder, jaar. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: Verwekking en geboorte -> Wrongful birth-vordering =vordering van ouders in eigen naam -> Geboorte : verplichtingen -> 4. -> Afstamming -> Juridische begrippen binnen de afstammingsregeling -> Moederlijke afstamming -> Draagmoederschap -> Vaderlijke afstamming -> Buiten het heterohuwelijk Erkenning: Vaststelling van de afstamming: -> Onderzoek naar vaderschap: Aantonen van ofwel: Bezit van -> Een kind geboren in een homofiele tweerelatie Wet.
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 2 begin van de natuurlijke persoon in eigen woorden uitleggen.
+- Je kan de kern van begin van de natuurlijke persoon in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -668,15 +668,15 @@ Gebruik beelden in dit hoofdstuk als geheugenankers: koppel elk schema of elke i
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 9: Hoofdstuk 4 Bekwaamheid
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 4 bekwaamheid. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 9: Bekwaamheid
+In dit hoofdstuk bouw je stap voor stap inzicht op in bekwaamheid. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op persoon, vrederechter, bescherming, vertegenwoordiging, beschermde. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: Rechtsbekwaamheid Handelingsbekwaamheid Wilsbekwaamheid -> Handelingsonbekwaamheid Minderjarigen -> Handelingsonbekwaamheid meerderjarige beschermde personen -> Welke 2 mogelijkheden voorziet de wet? -> Buiten-gerechtelijke bescherming -> Gerechtelijke bescherming bewindvoerig -> Gerechtelijke bescherming via bewindvoerder -> Vertegenwoordiging Beheer van goederen Besteding als goed redelijk -> De bewindvoerder -> Procedure aanvraag bewindvoering Verzoekschrift aan vrederechter Vrederechter roept -> De vertrouwenspersoon Bescherming + ondersteuning van de persoon.
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 4 bekwaamheid in eigen woorden uitleggen.
+- Je kan de kern van bekwaamheid in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -761,15 +761,15 @@ Gebruik beelden in dit hoofdstuk als geheugenankers: koppel elk schema of elke i
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 10: Hoofdstuk 5 Orgaan- transplantatie bij levenden
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 5 orgaan- transplantatie bij levenden. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 10: Orgaan- transplantatie bij levenden
+In dit hoofdstuk bouw je stap voor stap inzicht op in orgaan- transplantatie bij levenden. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op geen, donor, toestemming, transplantatie, organen. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: Toepasselijke wetgeving -> Niet van toepassing op : Bloed(derivaten) Embryo’s, gameten, -> Voorwaarden -> Minderjarigen Min 12 jaar geen toestemming mogelijk, ook.
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 5 orgaan- transplantatie bij levenden in eigen woorden uitleggen.
+- Je kan de kern van orgaan- transplantatie bij levenden in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -805,15 +805,15 @@ Dit hoofdstuk is vooral tekstueel: maak zelf een eenvoudig schema van begrippen,
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 11: Hoofdstuk 7 bescherming PPA
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 7 bescherming ppa. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 11: bescherming PPA
+In dit hoofdstuk bouw je stap voor stap inzicht op in bescherming ppa. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op behandeling, vrederechter, vrijwillige, voorwaarden, opname. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: Bescherming van personen met een psychiatrische aandoening -> Doelstellingen van Wet van 16 mei 2024 -> BOM : Toepassingsvoorwaarden -> Beslissing van opname moet genomen worden door een -> Thema 117 -> Twee procedures De gewone procedure De spoedprocedure -> Gewone procedure -> Spoedprocedure -> De beschermde observatiemaatregel -> Einde van de beschermde observatiemaatregel -> Vrijwillig behandeling onder voorwaarden(VBOV) -> Verpleging in een gezin.
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 7 bescherming ppa in eigen woorden uitleggen.
+- Je kan de kern van bescherming ppa in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -911,15 +911,15 @@ Gebruik beelden in dit hoofdstuk als geheugenankers: koppel elk schema of elke i
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 12: Deel 3 Aansprakelijk- heid van de VPK
-In dit hoofdstuk bouw je stap voor stap inzicht op in deel 3 aansprakelijk- heid van de vpk. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 12: Aansprakelijk- heid van de VPK
+In dit hoofdstuk bouw je stap voor stap inzicht op in aansprakelijk- heid van de vpk. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op aansprakelijkheid, fout, daad, korte, structuur-. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: Begrip en vormen -> Vormen -> Vormen van aansprakelijkheid -> strafrechtelijke aansprakelijk heid -> Het misdrijf -> Burgerlijke aansprakelijk- heid -> Buiten contractuele AS -> Buitencontractuele aansprakelijkheid -> Overzicht van de buitencontractuele aansprakelijkheidsregimes -> AH van aanstellers voor hun aangestelden -> Contractuele aansprakelijk- -> Contractuele aansprakelijkheid.
 
 Leerdoelen:
-- Je kan de kern van deel 3 aansprakelijk- heid van de vpk in eigen woorden uitleggen.
+- Je kan de kern van aansprakelijk- heid van de vpk in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -1024,15 +1024,15 @@ Gebruik beelden in dit hoofdstuk als geheugenankers: koppel elk schema of elke i
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 13: Hoofdstuk 5
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 5. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 13
+In dit hoofdstuk bouw je stap voor stap inzicht op in . Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op casus, patiënt, fout, aansprakelijk, schade. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: Toepassingsgebied van de wet -> Fonds Medische ongevallen (FMO) -> Bij een medisch ongeval 2 mogelijkheden De rechtbank -> Casussen Aansprakelijkheid -> Casus 3 Een VPK in dienst bij een -> Casus 5 Een PT wordt bewusteloos opgenomen op -> Casus 7 Chirurgen kunnen het verwijderen van drains -> Casus 8 De lichaamstemperatuur van een pasgeborene werd.
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 5 in eigen woorden uitleggen.
+- Je kan de kern van  in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -1088,15 +1088,15 @@ Dit hoofdstuk is vooral tekstueel: maak zelf een eenvoudig schema van begrippen,
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 14: Hoofdstuk 6 Misdrijven beroeps- uitoefening
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 6 misdrijven beroeps- uitoefening. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 14: Misdrijven beroeps- uitoefening
+In dit hoofdstuk bouw je stap voor stap inzicht op in misdrijven beroeps- uitoefening. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op beroepsgeheim, patiënt, gevaar, persoon, heeft. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: 1. Wettelijke hulpverleningsplicht -> 2. Integriteitsaantasting door een ernstig gebrek aan voorzorg of voorzichtigheid -> 3. Valsheid in geschriften -> 4. Beroepsgeheim -> 4.1. Beroepsgeheim : Het wetsartikel en belang -> Evolutie Van geschreven documenten naar geautomatiseerde en verwerkte -> 4.2. Wettelijke voorwaarden -> Geheimen die hun zijn toevertrouwd”: Ruim interpreteren : -> Wijze van bekendmaking is niet relevant Mondeling Laten -> Beroepsgeheim en sociale media De VPK mag geen -> Beroepsgeheim versus discretieplicht Discretieplicht geldt voor : Bepaalde -> 4.3. Wettelijke uitzonderingen op het BG.
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 6 misdrijven beroeps- uitoefening in eigen woorden uitleggen.
+- Je kan de kern van misdrijven beroeps- uitoefening in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -1287,15 +1287,15 @@ Dit hoofdstuk is vooral tekstueel: maak zelf een eenvoudig schema van begrippen,
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 15: Hoofdstuk 1 Situering van de wet
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 1 situering van de wet. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 15: Situering van de wet
+In dit hoofdstuk bouw je stap voor stap inzicht op in situering van de wet. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op beroepen, beoefenaars, uitoefening, klinisch, betreffende. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: De WUG = de Wet betreffende de uitoefening.
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 1 situering van de wet in eigen woorden uitleggen.
+- Je kan de kern van situering van de wet in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -1316,15 +1316,15 @@ Dit hoofdstuk is vooral tekstueel: maak zelf een eenvoudig schema van begrippen,
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 16: Hoofdstuk 3 Het beroep van de verpleeg- kundige
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 3 het beroep van de verpleeg- kundige. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 16: Het beroep van de verpleeg- kundige
+In dit hoofdstuk bouw je stap voor stap inzicht op in het beroep van de verpleeg- kundige. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op handelingen, medische, arts, voorschrift, verpleegkundige. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: De bescherming van het beroep -> De huidige opleiding HBO5 Verpleegkunde wordt hervormd tot -> Zorgkundigen Enkel verpleegkundige handelingen vastgelegd in KB Toevertrouwd -> 2. De wettelijke verplichte visering van het diploma van verpleegkunde -> 3. De verpleegkundige activiteiten -> De A-handelingen -> B-handelingen -> C-handelingen -> De C-handelingen =de toevertrouwde handelingen De voorbereiding en -> Het medisch voorschrift Nodig voor B2 en C-handelingen -> Het verpleegkundig dossier De A, B en C-handelingen.
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 3 het beroep van de verpleeg- kundige in eigen woorden uitleggen.
+- Je kan de kern van het beroep van de verpleeg- kundige in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -1395,15 +1395,15 @@ Dit hoofdstuk is vooral tekstueel: maak zelf een eenvoudig schema van begrippen,
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 17: Hoofdstuk 4 het beroep van zorgkundige
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 4 het beroep van zorgkundige. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 17: het beroep van zorgkundige
+In dit hoofdstuk bouw je stap voor stap inzicht op in het beroep van zorgkundige. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op equipe, toezicht, zorgkundige, medicatie, activiteiten. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: Zorgkundige begrip -> Gestructureerde equipe.
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 4 het beroep van zorgkundige in eigen woorden uitleggen.
+- Je kan de kern van het beroep van zorgkundige in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -1429,15 +1429,15 @@ Dit hoofdstuk is vooral tekstueel: maak zelf een eenvoudig schema van begrippen,
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 18: Hoofdstuk 5 verpleegkundig attest mantelzorgers
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 5 verpleegkundig attest mantelzorgers. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 18: verpleegkundig attest mantelzorgers
+In dit hoofdstuk bouw je stap voor stap inzicht op in verpleegkundig attest mantelzorgers. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op naam, meer, zorg, aanleren, mantelzorgattest. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: Mantelzorg -> Het mantelzorgattest.
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 5 verpleegkundig attest mantelzorgers in eigen woorden uitleggen.
+- Je kan de kern van verpleegkundig attest mantelzorgers in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -1463,15 +1463,15 @@ Dit hoofdstuk is vooral tekstueel: maak zelf een eenvoudig schema van begrippen,
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 19: Deel 5 De rechten van de patiënt
-In dit hoofdstuk bouw je stap voor stap inzicht op in deel 5 de rechten van de patiënt. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 19: De rechten van de patiënt
+In dit hoofdstuk bouw je stap voor stap inzicht op in de rechten van de patiënt. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op heeft, haar, marieke, recht, zich. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: Casus -> De arts vertelt dat Marieke het dossier mag -> Juridische vragen bij de casus -> Is altijd toestemming van de patiënt vereist of.
 
 Leerdoelen:
-- Je kan de kern van deel 5 de rechten van de patiënt in eigen woorden uitleggen.
+- Je kan de kern van de rechten van de patiënt in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -1507,15 +1507,15 @@ Dit hoofdstuk is vooral tekstueel: maak zelf een eenvoudig schema van begrippen,
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 20: Hoofdstuk 1 Historische achtergrond
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 1 historische achtergrond. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 20: Historische achtergrond
+In dit hoofdstuk bouw je stap voor stap inzicht op in historische achtergrond. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op hervorming, inzake, kwaliteitsvolle, praktijkvoering, gezondheidszorg. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: Wet van 22.08.2002 (= WRP) Hervorming Wet van.
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 1 historische achtergrond in eigen woorden uitleggen.
+- Je kan de kern van historische achtergrond in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -1538,15 +1538,15 @@ Gebruik beelden in dit hoofdstuk als geheugenankers: koppel elk schema of elke i
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 21: Hoofdstuk 2 toepasselijke wetgeving en toepassings- gebied
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 2 toepasselijke wetgeving en toepassings- gebied. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 21: toepasselijke wetgeving en toepassings- gebied
+In dit hoofdstuk bouw je stap voor stap inzicht op in toepasselijke wetgeving en toepassings- gebied. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op patiënt, persoon, rechten, gezondheidszorg, verzoek. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: Definities (art. 2) -> Kwaliteitswet : Wet van 22 april 2019 Vroegtijdige.
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 2 toepasselijke wetgeving en toepassings- gebied in eigen woorden uitleggen.
+- Je kan de kern van toepasselijke wetgeving en toepassings- gebied in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -1572,15 +1572,15 @@ Dit hoofdstuk is vooral tekstueel: maak zelf een eenvoudig schema van begrippen,
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 22: Hoofdstuk 3 Voornaamste patiënten- rechten
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 3 voornaamste patiënten- rechten. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 22: Voornaamste patiënten- rechten
+In dit hoofdstuk bouw je stap voor stap inzicht op in voornaamste patiënten- rechten. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op recht, patiënt, toestemming, informatie, geen. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: 1. Recht op samenwerking, respect en overleg (art. 4 WRP) -> 2. Recht op zelfbeschikking, kwaliteitsvolle dienstverlening en vroegtijdige zorgplanning (art. 5 WRP) -> Recht op zelfbeschikking Met eerbiediging van de menselijke -> 3. Recht op vrije keuze gezondheidszorgbeoefenaar(art. 6 WRP) -> 4. Recht op informatie (art. 7 WRP) -> Recht op geen informatie (art. -> 5. Recht op geïnformeerde toestemming (art. 8 WRP) -> Toestemming weigeren voor medische behandeling (art 8/1 WRP) -> 6. Recht patiëntendossier (art. 9 WRP) -> Zorgvuldig en veilig bewaard dossier Min. -> Inzage van het dossier van een wilsbekwame, meerderjarige -> Inzage van het patiëntendossier van een wilsonbekwame meerderjarige.
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 3 voornaamste patiënten- rechten in eigen woorden uitleggen.
+- Je kan de kern van voornaamste patiënten- rechten in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -1715,15 +1715,15 @@ Gebruik beelden in dit hoofdstuk als geheugenankers: koppel elk schema of elke i
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 23: Hoofdstuk 4 Verplichtingen van de patiënt
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 4 verplichtingen van de patiënt. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 23: Verplichtingen van de patiënt
+In dit hoofdstuk bouw je stap voor stap inzicht op in verplichtingen van de patiënt. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op casus, moet, patiënt, quid, mogelijk. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: Verplichtingen van de patiënt WRP -> Federale commissie Rechten van de patiënt -> Casussen -> Casus 3 Els wordt binnengebracht in spoed na -> Casus 5 Stephanie heeft een vlekkeloze zwangerschap totdat -> Casus 7 An is een psychiatrische patiënte met.
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 4 verplichtingen van de patiënt in eigen woorden uitleggen.
+- Je kan de kern van verplichtingen van de patiënt in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -1769,15 +1769,15 @@ Dit hoofdstuk is vooral tekstueel: maak zelf een eenvoudig schema van begrippen,
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 24: Hoofdstuk 1 Gehuwden
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 1 gehuwden. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 24: Gehuwden
+In dit hoofdstuk bouw je stap voor stap inzicht op in gehuwden. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op verbod, plicht, maatregelen, kinderen, echtgenoten. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: Toepasselijke wetgeving en definitie -> Grondvoorwaarden huwelijk -> Vormvoorwaarden van het huwelijk -> Gevolgen van het huwelijk -> Wat als het misgaat? -> Einde van het huwelijk -> Echtscheiding -> Afspraken over de gemeenschappelijke kinderen Uitoefening van het -> Vereffening en verdeling van de huwgemeenschap of onverdeeldheden -> Keuzevrijheid : https://youtu.be/JilrpBQW0Fs Wettelijk stelsel Algehele gemeenschap Zuivere -> Taak van de notaris Vereffening en verdeling starten.
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 1 gehuwden in eigen woorden uitleggen.
+- Je kan de kern van gehuwden in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -1854,15 +1854,15 @@ Gebruik beelden in dit hoofdstuk als geheugenankers: koppel elk schema of elke i
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 25: Hoofdstuk 2 Samen- wonenden
-In dit hoofdstuk bouw je stap voor stap inzicht op in hoofdstuk 2 samen- wonenden. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 25: Samen- wonenden
+In dit hoofdstuk bouw je stap voor stap inzicht op in samen- wonenden. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op wettelijk, geen, samenwonen, samenwoning, lucas. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: Samenwonen is het nieuwe trouwen DINSDAG 5 JUNI -> Toepasselijke wetgeving -> Verschillende vormen van buitenhuwelijkse samenleving -> Bevoegde rechtbank -> Gevolgen van de samenwoning -> Feitelijk samenwonen Geen rechtsgevolgen Geen bijdrageplicht, geen bijzonder -> Einde van de samenwoning -> Casussen -> Casus 3 Lieve wenst te trouwen met Lucas..
 
 Leerdoelen:
-- Je kan de kern van hoofdstuk 2 samen- wonenden in eigen woorden uitleggen.
+- Je kan de kern van samen- wonenden in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
@@ -1927,15 +1927,15 @@ Gebruik beelden in dit hoofdstuk als geheugenankers: koppel elk schema of elke i
 - Hoe zou je dit uitleggen aan een medestudent zonder juridische voorkennis?
 - Welke fout zie je vaak in casussen rond dit onderwerp?
 
-## Hoofdstuk 26: Deel 7 De GDPR
-In dit hoofdstuk bouw je stap voor stap inzicht op in deel 7 de gdpr. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
+## Hoofdstuk 26: De GDPR
+In dit hoofdstuk bouw je stap voor stap inzicht op in de gdpr. Lees de thema's in volgorde en koppel elke juridische regel aan een concrete zorgsituatie.
 
 Kernboodschap: Dit hoofdstuk focust op recht, gegevens, persoonsgegevens, verwerking, beginsel. Gebruik deze leerstof om juridische keuzes te motiveren in zorgcasussen.
 
 Leerlijn binnen dit hoofdstuk: Wetgevend kader -> Toepassingsgebied -> Algemene verplichtingen -> Algemeen beginsel Artikel 9 § 1 AVG verbiedt -> Voorwaarden waaronder van het verbod kan worden afgeweken -> Organisatorische verplichtingen -> Rechten van het cliënteel -> E-health -> eHealthplatform Bv Helena Geïnformeerde toestemming Voor de elektronische -> Sancties bij niet-naleving Bewijslast bij verwerker Klachten bij -> Tips om boetes te voorkomen Screen je activiteit.
 
 Leerdoelen:
-- Je kan de kern van deel 7 de gdpr in eigen woorden uitleggen.
+- Je kan de kern van de gdpr in eigen woorden uitleggen.
 - Je kan juridische regels correct toepassen op een verpleegkundige casus.
 - Je kan onderscheid maken tussen definities, procedures en praktische gevolgen.
 
